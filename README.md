@@ -1,18 +1,20 @@
 # [akimoi0](github.com/akimoi0)
 - I'm Akimoi, otherwise known as Hoang!
 
-
-# About me / Fun Fact
+---
+## About me / Fun Fact
 - Vietnamese is the language I speak at home, otherwise English.
 - I'm Vietnamese-American, my parents are from Vietnam.
 - There are 4 pet birds, whose breed is a Green-Cheeked Conure!
 
-# Career / Education
+---
+## Career / Education
 - Self-Studying Mathematics, Science and Computer Science!
 - My strongest programming language is Java.
 - Enrolled in College as a Dual Enrollment Student. (College Freshmen)
 
-# Projects
+---
+## Projects
 - Basic Arduino projects that usually involves LCD, Voice Sensor and Keypad. I used the Elegoo UNO R3 circuit board, it's compatible with the IDE but I believe the kit lacked features or components compared to the original Arduino Circuit Board.
 - Course & Student Management System (In Terminal), written in Java when I was 15 to reinforce fundamental OOP concepts.
 - VEX Robotic that could pick up objects accurately, one of the first robot I made during high school freshmen year in Engineering class.
