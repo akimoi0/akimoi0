@@ -11,7 +11,7 @@
 ## Career / Education
 - Self-Studying Mathematics, Science and Computer Science!
 - My strongest programming language is Java.
-- Enrolled in College as a Dual Enrollment Student. (College Freshmen)
+- Enrolled in College as a Running-Start (Dual Enrollment WA) Student. (College Freshmen)
 
 ---
 ## Projects
